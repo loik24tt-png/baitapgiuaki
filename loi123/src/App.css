@@ -1,0 +1,335 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* CONTAINER */
+.container {
+  position: relative;
+}
+
+/* BANNER */
+.banner {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  object-position: bottom;
+}
+
+/* OVERLAY (đè lên banner) */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+/* LOGO */
+.logo {
+  width: 60px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+/* BUTTON */
+nav button {
+  padding: 10px 30px 10px 30px;
+  border: none;
+  background: #5a3e36;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* HOVER */
+nav button:hover {
+  background: #8b5e3c;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  padding: 5px 80px;
+}
+
+/* Ảnh trái */
+.gallery .left {
+  grid-row: span 2; /* 👈 ăn 2 hàng */
+}
+
+.gallery img {
+  width: 700px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Bên phải */
+.gallery .right {
+  display: contents; 
+}
+
+/* 2 ảnh phải */
+.gallery .right img {
+  height: 240px;
+  width: 650px;
+}
+.menu-section {
+  height: 550px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: "Segoe UI", cursive;
+}
+
+/* ===== SECTION FULL ===== */
+.menu-section {
+  width: 100%;
+  height: 900px;
+  padding: 25x 20px;
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== LỚP PHỦ ===== */
+.menu-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.55); /* 👈 chỉnh đúng độ mờ */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== TITLE ===== */
+.menu-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 95px; /* 👈 to hơn */
+  margin-bottom: 50px;
+  color: #3b2b26;
+  font-weight: normal;
+}
+
+/* ===== 2 CỘT ===== */
+.menu-container {
+  display: flex;
+  gap: 140px; /* 👈 khoảng cách rộng hơn */
+}
+
+/* ===== CỘT ===== */
+.menu-column {
+  width: 380px;
+}
+
+/* ===== DÒNG MENU ===== */
+.menu-row {
+  display: flex;
+  align-items: center;
+  font-size: 28px;
+  margin: 18px 0;
+  font-family: 'Dancing Script', cursive;
+  color: #3b2b26;
+}
+
+/* TEXT */
+.menu-row span {
+  background: rgba(255,255,255,0.9);
+  padding: 0 8px;
+  z-index: 1;
+}
+
+/* ===== DẤU CHẤM CHUẨN ===== */
+.menu-row::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px dotted #3b2b26;
+  margin: 0 12px;
+}
+
+/* ===== BUTTON ===== */
+.menu-button {
+  margin-top: 50px;
+  padding: 18px 70px;
+  font-size: 32px;
+  border: none;
+  border-radius: 50px;
+  background: #c47a2c;
+  color: #2b1a12;
+  cursor: pointer;
+  font-family: 'Dancing Script', cursive;
+  transition: 0.3s;
+}
+
+.menu-button:hover {
+  background: #a96424;
+  transform: scale(1.05);
+}
+
+
+.cf-news {
+  padding: 60px 0;
+  background: #f5f5f5;
+}
+
+.cf-news-wrap {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  gap: 30px;
+}
+
+.cf-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cf-card:hover {
+  transform: translateY(-5px);
+}
+
+.cf-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.cf-card h3 {
+  font-size: 22px;
+  margin: 15px;
+  font-weight: bold;
+}
+
+.cf-card p {
+  margin: 0 15px 20px;
+  color: #555;
+  line-height: 1.6;
+}
+.cf-footer {
+  background: #2b1a14;
+  color: #fff;
+  padding: 60px 0;
+  background-image: url('/pattern.png'); /* nếu có */
+}
+
+.cf-container {
+  width: 90%;
+  margin: auto;
+}
+
+/* top logo */
+.cf-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.cf-logo {
+  width: 60px;
+}
+
+.cf-top h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* grid */
+.cf-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* column */
+.cf-col h4 {
+  color: #f0c674;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.cf-col p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.cf-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cf-col ul li {
+  margin-bottom: 10px;
+  color: #ddd;
+}
+
+/* social */
+.cf-social {
+  margin-top: 15px;
+}
+
+.cf-social i {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* fanpage */
+.cf-fanpage .box {
+  width: 200px;
+  height: 120px;
+  background: #fff;
+  margin-bottom: 10px;
+}
+
+.cf-fanpage button {
+  background: #f0c674;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cf-fanpage button:hover {
+  background: #fff;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .cf-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .cf-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
